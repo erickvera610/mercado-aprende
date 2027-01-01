@@ -1,0 +1,21 @@
+{
+  "project": "mercado-aprende",
+  "date_utc": "2027-01-01",
+  "executed_at_utc": "2027-01-01T19:59:44.697748+00:00",
+  "data_kind": "fictional/synthetic",
+  "execution_method": "Python script",
+  "seed": 20270101,
+  "input": {
+    "title": "Fictional product 2027-01-01",
+    "category": "Libros",
+    "condition": "Usado",
+    "price": "78",
+    "description": "Daily fictional exercise product"
+  },
+  "output": {
+    "published": true,
+    "purchased": true,
+    "history_visible": true
+  },
+  "completed": true
+}
